@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Jarvis – Personal AI Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="title-block">
+          <span class="logo-badge">J</span>
+          <div>
+            <h1>Jarvis</h1>
+            <p class="subtitle">Your context-aware personal assistant</p>
+          </div>
+        </div>
+        <div class="status-pill" id="status-pill">Backend: checking…</div>
+      </header>
+
+      <main class="chat-layout">
+        <section class="chat-window" id="chat-window"></section>
+
+        <form id="chat-form" class="chat-input-row">
+          <textarea
+            id="chat-input"
+            rows="1"
+            placeholder="Ask Jarvis anything about your product, docs, or tasks…"
+          ></textarea>
+          <button type="submit" id="send-btn">Send</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
